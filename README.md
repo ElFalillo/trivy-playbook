@@ -1,4 +1,3 @@
-# trivy-playbook
 # Playbook Trivy — Escáner de vulnerabilidades
 
 Guía práctica para entender, instalar y probar Trivy en una máquina virtual Debian 13 sobre Proxmox.
@@ -14,8 +13,7 @@ Guía práctica para entender, instalar y probar Trivy en una máquina virtual D
 7. [Comandos favoritos](#comandos-favoritos)
 8. [Generar y ver informes](#generar-y-ver-informes)
 9. [Problemas frecuentes y soluciones](#problemas-frecuentes-y-soluciones)
-10. [Limpieza](#limpieza)
-11. [Fuentes](#fuentes)
+10. [Fuentes](#fuentes)
 
 ---
 
